@@ -1,0 +1,11 @@
+Guion opcional — voz en off IA (español, tono cálido y premium).
+Colocar el MP3 generado en: public/audio/voiceover-resto-hero-es.mp3
+
+Ya tienes un QR. Pero, ¿está vendiendo por tu restaurante?
+Un PDF puede mostrar tu carta, pero no puede ayudarte a entender a tus clientes, reducir errores o hacer que vuelvan.
+Fragtium convierte cada mesa en una experiencia conectada:
+menú visual, traducciones, pedidos, pagos, feedback, fidelización y datos.
+Cliente, sala, cocina y dueño. Todos en la misma plataforma.
+Fragtium Resto.
+Convierte cada mesa en ventas, datos y clientes que vuelven.
+Empieza gratis.

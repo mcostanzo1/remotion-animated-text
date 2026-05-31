@@ -7,10 +7,11 @@
   "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.460",
+    "@remotion/google-fonts": "4.0.460",
+    "@remotion/tailwind-v4": "4.0.460",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "4.0.460",
-    "@remotion/tailwind-v4": "4.0.460",
     "tailwindcss": "4.0.0"
   },
   "devDependencies": {
@@ -24,6 +25,22 @@
   "scripts": {
     "dev": "remotion studio",
     "build": "remotion bundle",
+    "render:menu-qr": "remotion render src/index.ts FeatureMenuQrEs out/feature-menu-qr-es.mp4",
+    "render:menu-qr:es": "remotion render src/index.ts FeatureMenuQrEs out/feature-menu-qr-es.mp4",
+    "render:menu-qr:en": "remotion render src/index.ts FeatureMenuQrEn out/feature-menu-qr-en.mp4",
+    "render:menu-qr:fr": "remotion render src/index.ts FeatureMenuQrFr out/feature-menu-qr-fr.mp4",
+    "render:menu-qr:it": "remotion render src/index.ts FeatureMenuQrIt out/feature-menu-qr-it.mp4",
+    "render:resto-hero:horizontal:es": "remotion render src/index.ts RestoHeroHorizontalEs out/resto-hero-horizontal-es.mp4",
+    "render:resto-hero:horizontal:en": "remotion render src/index.ts RestoHeroHorizontalEn out/resto-hero-horizontal-en.mp4",
+    "render:resto-hero:horizontal:fr": "remotion render src/index.ts RestoHeroHorizontalFr out/resto-hero-horizontal-fr.mp4",
+    "render:resto-hero:horizontal:it": "remotion render src/index.ts RestoHeroHorizontalIt out/resto-hero-horizontal-it.mp4",
+    "render:resto-hero:vertical:es": "remotion render src/index.ts RestoHeroVerticalEs out/resto-hero-vertical-es.mp4",
+    "render:resto-hero:vertical:en": "remotion render src/index.ts RestoHeroVerticalEn out/resto-hero-vertical-en.mp4",
+    "render:resto-hero:vertical:fr": "remotion render src/index.ts RestoHeroVerticalFr out/resto-hero-vertical-fr.mp4",
+    "render:resto-hero:vertical:it": "remotion render src/index.ts RestoHeroVerticalIt out/resto-hero-vertical-it.mp4",
+    "render:resto-hero:horizontal": "npm run render:resto-hero:horizontal:es",
+    "render:resto-hero:vertical": "npm run render:resto-hero:vertical:es",
+    "render:resto-hero:all": "npm run render:resto-hero:horizontal:es && npm run render:resto-hero:horizontal:en && npm run render:resto-hero:horizontal:fr && npm run render:resto-hero:horizontal:it && npm run render:resto-hero:vertical:es && npm run render:resto-hero:vertical:en && npm run render:resto-hero:vertical:fr && npm run render:resto-hero:vertical:it",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
   },
